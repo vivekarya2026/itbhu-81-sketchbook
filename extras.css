@@ -349,3 +349,17 @@ html:not(.knows-folds) .fold:not(.open) .fold-tab{animation:nudge 5s ease-in-out
 .faces i{display:flex;align-items:center;justify-content:center;line-height:1}
 @media(max-width:640px){.faces{grid-template-columns:repeat(3,minmax(0,1fr))}.faces button{font-size:14px}}
 @media(max-height:520px){.fold .tape{width:32px;height:13px}.fold.right .tape{left:-16px}.fold.left .tape{right:-16px}}
+
+/* painted Banaras ground: same watercolour hand as the book */
+.wash{background:#f7ecd8 url(sk/bg-banaras-wide.jpg) center bottom / cover no-repeat;opacity:1}
+.wash:after{background:linear-gradient(180deg,rgba(247,236,216,0) 56%,rgba(247,236,216,.42) 74%,rgba(247,236,216,.62) 100%)}
+@media (max-aspect-ratio:3/4){.wash{background-image:url(sk/bg-banaras-tall.jpg)}}
+
+.botany,.bloom{display:none!important}
+.top:before{background:linear-gradient(180deg,rgba(247,236,216,.95),rgba(247,236,216,.75) 48%,rgba(247,236,216,0));-webkit-mask-image:radial-gradient(58% 100% at 50% 0,#000 52%,transparent 100%);mask-image:radial-gradient(58% 100% at 50% 0,#000 52%,transparent 100%)}
+.sb-captions,.sb-captions *,.hero p{text-shadow:0 0 6px #f7ecd8,0 0 12px #f7ecd8,0 0 2px #f7ecd8}
+
+@media (max-width:700px){.top:before{-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent);mask-image:linear-gradient(180deg,#000 62%,transparent);background:linear-gradient(180deg,rgba(247,236,216,.97),rgba(247,236,216,.9) 62%,rgba(247,236,216,0))}}
+
+/* soft paper behind reading sections so the skyline never competes with text */
+.page.home>section:not(.hero){background:rgba(247,236,216,.84);box-shadow:0 0 48px 36px rgba(247,236,216,.84)}
